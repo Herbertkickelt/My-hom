@@ -1,0 +1,6 @@
+{
+  "name": "Eldoria Warlords",
+  "description": "Epic turn-based fantasy strategy game inspired by Heroes of Might and Magic VI with stunning modern graphics and UI",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
